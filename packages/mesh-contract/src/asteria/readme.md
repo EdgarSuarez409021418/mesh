@@ -25,3 +25,4 @@ To accumulate fuel, ships must _gather_ these tokens which are distributed rando
 To create a ship, a participant must mint the corresponding NFT from the valid policy id. A minimum amount of ADA will be requried for the mint. This ADA used to mint the ships will be increment the rewards locked for the winner. The initial position of the ship is decided by the player but is contrainted to the external boundary of the grid.
 
 A unique UTxO will be place at the center of the grid to hold the rewards for the winner of the challenge. To claim rewards, a ship must be located at the center of the grid. Each claim is allowed to collect 1/2 of the total rewards.
+<!-- Auto-update: 2025-10-09T21:50:18.579606 -->
